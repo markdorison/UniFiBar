@@ -390,12 +390,20 @@ final class WiFiStatus {
         satisfaction = nil
         signal = nil
         lastUpdated = Date()
+        recentlyRoamed = false
+        roamedFrom = nil
+        roamCyclesRemaining = 0
+        previousAPName = nil
     }
 
     func markError(_ error: ErrorState) {
         isConnected = false
         errorState = error
         lastUpdated = Date()
+        recentlyRoamed = false
+        roamedFrom = nil
+        roamCyclesRemaining = 0
+        previousAPName = nil
     }
 
     // MARK: - Helpers

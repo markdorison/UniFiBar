@@ -62,6 +62,12 @@ For development:
 Scripts/compile_and_run.sh
 ```
 
+## Testing
+
+```bash
+swift test
+```
+
 ## Setup
 
 1. Open UniFiBar from the menu bar
